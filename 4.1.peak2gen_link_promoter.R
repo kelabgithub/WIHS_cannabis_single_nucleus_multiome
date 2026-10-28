@@ -24,9 +24,6 @@ library(BSgenome.Hsapiens.UCSC.hg38)
 # 2. Define directories
 ############################################################
 
-# Modify these paths according to the project structure.
-# Relative paths are recommended for GitHub.
-
 deg_dir <- "results/sc_DEG"
 dar_dir <- "results/DAR"
 scrna_dir <- "data/peak_to_gene_objects"
